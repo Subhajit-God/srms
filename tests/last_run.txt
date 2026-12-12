@@ -1,0 +1,29 @@
+Run: 2026-12-12T10:05:34Z
+auth             35 checks passed
+stages4-6        37 checks passed
+stages7-8        36 checks passed
+stage9           17 checks passed
+stage10          20 checks passed
+stage11          9 checks passed
+stage12          20 checks passed
+stage13          18 checks passed
+stage14          15 checks passed
+stage15          20 checks passed
+stage16          16 checks passed
+stage17          14 checks passed
+stage18          16 checks passed
+stage19          18 checks passed
+stage20          18 checks passed
+stage21          20 checks passed
+stage22          23 checks passed
+stage23_bengali  7 checks passed
+stage23_captcha  9 checks passed
+stage24          26 checks passed
+backup_crypto    6 checks passed
+security         21 checks passed
+acceptance       19 of 19 acceptance steps passed
+perf             10 checks passed
+runner_selftest  7 checks passed
+browser          104 browser checks passed
+
+RESULT: ALL PASSED
